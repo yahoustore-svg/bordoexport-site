@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bordoexport — Fret maritime de Bordeaux vers l'Afrique</title>
+<link rel="icon" href="assets/bordoexport-logo.png">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a href="#top" class="brand">
+      <img src="assets/bordoexport-logo.png" alt="Bordoexport">
+      <span>
+        <span class="brand-name">BORDO<span>EXPORT</span></span>
+        <span class="brand-sub">Wine &amp; Shipping</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#services">Services</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#suivi">Suivi</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a href="https://wa.me/33615584776" target="_blank" rel="noopener" class="icon-wa" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+      </a>
+      <a href="#devis" class="btn btn-gold">Demander un devis</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- mobile drawer -->
+<div class="drawer" id="drawer">
+  <div class="drawer-panel">
+    <div class="drawer-top">
+      <span class="brand-name" style="color:#fff">BORDO<span style="color:var(--gold)">EXPORT</span></span>
+      <button id="drawerClose" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <a href="#services">Services</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#calendrier">Départs</a>
+    <a href="#suivi">Suivi</a>
+    <a href="#contact">Contact</a>
+    <a href="#devis" class="btn btn-gold btn-block" style="margin-top:18px;color:var(--navy-deep)">Demander un devis</a>
+    <a href="https://wa.me/33615584776" target="_blank" rel="noopener" class="btn btn-wa-solid btn-block" style="margin-top:10px">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.52 10c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18z"/></svg>
+      Écrire sur WhatsApp
+    </a>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Bordeaux → Afrique de l'Ouest &amp; centrale</span>
+      <h1>Vos colis de Bordeaux vers l'Afrique, livrés <em>porte-à-porte</em>.</h1>
+      <p class="hero-sub">Enlèvement à domicile, emballage, transport maritime par conteneur, dédouanement et livraison. On s'occupe de tout, vous suivez votre envoi du départ à l'arrivée.</p>
+      <div class="hero-ctas">
+        <a href="#devis" class="btn btn-gold btn-lg">Demander un devis</a>
+        <a href="https://wa.me/33615584776" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+          Écrire sur WhatsApp
+        </a>
+      </div>
+      <div class="hero-trust">
+        <div><div class="t-num">+2 500</div><div class="t-lab">colis livrés en Afrique</div></div>
+        <div><div class="t-num">7</div><div class="t-lab">destinations desservies</div></div>
+        <div><div class="t-num">100%</div><div class="t-lab">porte-à-porte, suivi inclus</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg class="hero-anchor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg>
+      <image-slot id="hero-photo" shape="rounded" radius="24" src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=1100&q=80&auto=format&fit=crop" placeholder="Photo — conteneur / port de Bordeaux, cartons chargés"></image-slot>
+      <div class="hero-badge">
+        <div class="hb-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <div><b>Enlèvement offert</b><span>en Nouvelle-Aquitaine dès 5 cartons</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DESTINATIONS ================= -->
+<section class="section cream" id="destinations">
+  <div class="wrap">
+    <div class="sect-head">
+      <span class="eyebrow">Destinations</span>
+      <h2>Nous livrons dans 7 destinations clés.</h2>
+      <p class="lead">De Cotonou à Libreville, nous expédions chaque mois vers les principaux ports d'Afrique de l'Ouest, d'Afrique centrale et vers Mayotte. Une destination ne figure pas ici ? Demandez-nous.</p>
+    </div>
+    <div class="dest-grid">
+      <a href="#devis" class="dest-card">
+        <span class="flag fl-bj"><i class="l"></i><i></i></span>
+        <div><div class="country">Bénin</div><div class="cities">Cotonou</div></div>
+        <span class="arrow">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="#devis" class="dest-card">
+        <span class="flag fl-ci"><i></i></span>
+        <div><div class="country">Côte d'Ivoire</div><div class="cities">Abidjan</div></div>
+        <span class="arrow">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="#devis" class="dest-card">
+        <span class="flag fl-cm"><i></i><span class="star"></span></span>
+        <div><div class="country">Cameroun</div><div class="cities">Douala · Kribi</div></div>
+        <span class="arrow">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="#devis" class="dest-card">
+        <span class="flag fl-tg"><i></i><i class="c"></i><span class="star"></span></span>
+        <div><div class="country">Togo</div><div class="cities">Lomé</div></div>
+        <span class="arrow">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="#devis" class="dest-card">
+        <span class="flag fl-sn"><i></i><span class="star"></span></span>
+        <div><div class="country">Sénégal</div><div class="cities">Dakar</div></div>
+        <span class="arrow">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="#devis" class="dest-card">
+        <span class="flag fl-ga"><i></i></span>
+        <div><div class="country">Gabon</div><div class="cities">Libreville</div></div>
+        <span class="arrow">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="#devis" class="dest-card">
+        <span class="flag fl-yt"><i></i></span>
+        <div><div class="country">Mayotte</div><div class="cities">Mamoudzou</div></div>
+        <span class="arrow">Demander un devis <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a href="https://wa.me/33615584776" target="_blank" rel="noopener" class="dest-card dest-feat">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="var(--gold-bright)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.4 8 12 8 12s8-6.6 8-12a8 8 0 0 0-8-8z"/></svg>
+        <div><div class="country">Une autre destination ?</div><div class="cities">Dites-nous où, on vous répond.</div></div>
+        <span class="arrow">Écrire sur WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMMENT CA MARCHE ================= -->
+<section class="section cream" id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="sect-head">
+      <span class="eyebrow">Comment ça marche</span>
+      <h2>De votre porte à la sienne, en 4 étapes.</h2>
+      <p class="lead">Vous n'avez rien à organiser. On vient chercher, on emballe, on expédie et on livre. Vous gardez le contact à chaque étape.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17h4V5H2v12h3"/><path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5v8h1"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></div>
+        <h3>Enlèvement à domicile</h3>
+        <p>On vient récupérer vos cartons, barriques ou meubles chez vous, partout en Nouvelle-Aquitaine.</p>
+      </div>
+      <div class="step">
+        <div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+        <h3>Emballage &amp; stockage</h3>
+        <p>Emballage soigné et sécurisé dans notre entrepôt, en attente du prochain départ conteneur.</p>
+      </div>
+      <div class="step">
+        <div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.5 0 2.5 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M12 10v4"/><path d="M12 2v3"/></svg></div>
+        <h3>Transport maritime</h3>
+        <p>Départ par conteneur depuis le port. Délais clairs annoncés à l'avance selon la destination.</p>
+      </div>
+      <div class="step">
+        <div class="s-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+        <h3>Dédouanement &amp; livraison</h3>
+        <p>Dédouanement inclus et livraison porte-à-porte jusqu'au destinataire. Mission accomplie.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEUX PARCOURS ================= -->
+<section class="section dark" id="parcours">
+  <div class="wrap">
+    <div class="sect-head">
+      <span class="eyebrow">Pour qui</span>
+      <h2>Particulier ou professionnel, on s'adapte.</h2>
+      <p class="lead">Que vous envoyiez un carton à la famille ou que vous importiez régulièrement des marchandises, vous avez le même interlocuteur sérieux.</p>
+    </div>
+    <div class="paths">
+      <div class="path-card">
+        <div class="path-img">
+          <span class="path-tag">Particuliers</span>
+          <image-slot id="path-particulier" radius="0" src="https://images.unsplash.com/photo-1600518464441-9154a4dea21b?w=900&q=80&auto=format&fit=crop" placeholder="Photo — cartons emballés, famille qui réceptionne un colis"></image-slot>
+        </div>
+        <div class="path-body">
+          <h3>Vous êtes un particulier</h3>
+          <p>Vous envoyez des cartons, barriques, meubles ou cadeaux à vos proches restés au pays. On s'occupe de tout, vous restez tranquille.</p>
+          <ul class="path-list">
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Cartons, barriques et effets personnels</li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Meubles et électroménager</li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Livraison directe à la famille</li>
+          </ul>
+          <a href="#devis" class="btn btn-gold btn-block">Demander un devis particulier</a>
+        </div>
+      </div>
+      <div class="path-card">
+        <div class="path-img">
+          <span class="path-tag">Professionnels</span>
+          <image-slot id="path-pro" radius="0" src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=900&q=80&auto=format&fit=crop" placeholder="Photo — véhicule chargé, marchandises sur palette, conteneur"></image-slot>
+        </div>
+        <div class="path-body">
+          <h3>Vous êtes un professionnel</h3>
+          <p>Vous importez des marchandises, expédiez des véhicules ou avez des volumes réguliers. Fiabilité, délais clairs et un suivi sérieux.</p>
+          <ul class="path-list">
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Marchandises et palettes</li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Véhicules et engins</li>
+            <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Volumes réguliers, tarifs dégressifs</li>
+          </ul>
+          <a href="#devis" class="btn btn-gold btn-block">Demander un devis pro</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TARIFS ================= -->
+<section class="section cream" id="tarifs">
+  <div class="wrap">
+    <div class="sect-head">
+      <span class="eyebrow">Tarifs indicatifs</span>
+      <h2>Des prix clairs, sans surprise.</h2>
+      <p class="lead">Voici nos tarifs de départ. Le prix exact dépend de la destination et du volume — on vous le confirme précisément avec votre devis.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <div class="p-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+        <h3>Carton standard</h3>
+        <p class="p-desc">Le format le plus courant pour vos effets, vêtements et cadeaux.</p>
+        <div class="price-amt"><span class="from">à partir de</span><span class="num">~100<small> €</small></span></div>
+        <a href="#devis" class="btn btn-ghost btn-block">Demander un devis</a>
+      </div>
+      <div class="price-card">
+        <div class="p-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10M7 21h10M5 7c0-2.2 14-2.2 14 0v10c0 2.2-14 2.2-14 0z"/><path d="M5 10.5h14M5 13.5h14"/></svg></div>
+        <h3>Barrique</h3>
+        <p class="p-desc">Idéale pour l'alimentaire, les denrées et gros volumes regroupés.</p>
+        <div class="price-amt"><span class="from">à partir de</span><span class="num">~150<small> €</small></span></div>
+        <a href="#devis" class="btn btn-ghost btn-block">Demander un devis</a>
+      </div>
+      <div class="price-card feat">
+        <span class="price-pill">Sur mesure</span>
+        <div class="p-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2v-3.34a4 4 0 0 0-1.17-2.83L18 9h-4"/><path d="M14 17V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v11h2"/><path d="M14 17H9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg></div>
+        <h3>Véhicules &amp; meubles</h3>
+        <p class="p-desc">Voitures, engins, mobilier et envois volumineux, étudiés au cas par cas.</p>
+        <div class="price-amt"><span class="from">tarif</span><span class="num">Sur devis</span></div>
+        <a href="#devis" class="btn btn-gold btn-block">Obtenir mon tarif</a>
+      </div>
+    </div>
+    <p class="price-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      Tarif exact confirmé selon la destination et le volume de votre envoi.
+    </p>
+  </div>
+</section>
+
+<!-- ================= CALENDRIER DES DEPARTS ================= -->
+<section class="section cream" id="calendrier" style="padding-top:0">
+  <div class="wrap">
+    <div class="sect-head">
+      <span class="eyebrow">Calendrier des départs</span>
+      <h2>Réservez votre place sur le prochain conteneur.</h2>
+      <p class="lead">Les départs partent vite. Voici les prochaines dates — confirmez votre devis pour bloquer votre espace.</p>
+    </div>
+    <div class="cal-wrap">
+      <div class="cal-head" style="display:grid;grid-template-columns:1.1fr 1.4fr 1fr auto;gap:18px;align-items:center">
+        <span>Départ</span><span>Destination</span><span>Disponibilité</span><span></span>
+      </div>
+      <div class="cal-row">
+        <div class="cal-date">18 JUIN<small>2026</small></div>
+        <div class="cal-dest"><span class="flag fl-ci"><i></i></span> Abidjan, Côte d'Ivoire</div>
+        <div><span class="cal-status st-open">Places disponibles</span></div>
+        <a href="#devis" class="btn btn-gold">Réserver</a>
+      </div>
+      <div class="cal-row">
+        <div class="cal-date">25 JUIN<small>2026</small></div>
+        <div class="cal-dest"><span class="flag fl-sn"><i></i><span class="star"></span></span> Dakar, Sénégal</div>
+        <div><span class="cal-status st-soon">Bientôt complet</span></div>
+        <a href="#devis" class="btn btn-gold">Réserver</a>
+      </div>
+      <div class="cal-row">
+        <div class="cal-date">02 JUIL.<small>2026</small></div>
+        <div class="cal-dest"><span class="flag fl-cm"><i></i><span class="star"></span></span> Douala, Cameroun</div>
+        <div><span class="cal-status st-open">Places disponibles</span></div>
+        <a href="#devis" class="btn btn-gold">Réserver</a>
+      </div>
+      <div class="cal-row">
+        <div class="cal-date">09 JUIL.<small>2026</small></div>
+        <div class="cal-dest"><span class="flag fl-bj"><i class="l"></i><i></i></span> Cotonou, Bénin</div>
+        <div><span class="cal-status st-open">Places disponibles</span></div>
+        <a href="#devis" class="btn btn-gold">Réserver</a>
+      </div>
+      <div class="cal-row">
+        <div class="cal-date">16 JUIL.<small>2026</small></div>
+        <div class="cal-dest"><span class="flag fl-ga"><i></i></span> Libreville, Gabon</div>
+        <div><span class="cal-status st-full">Complet — liste d'attente</span></div>
+        <a href="#devis" class="btn btn-ghost">M'avertir</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FORMULAIRE DEVIS ================= -->
+<section class="section devis" id="devis">
+  <div class="wrap devis-grid">
+    <div class="devis-copy">
+      <span class="eyebrow">Demande de devis</span>
+      <h2>Recevez votre prix en quelques minutes.</h2>
+      <p class="lead">Remplissez ce formulaire ou écrivez-nous directement sur WhatsApp. On revient vers vous rapidement avec un tarif clair.</p>
+      <ul class="devis-pts">
+        <li><span class="d-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg></span><div><b>Réponse rapide</b><span>Un devis sous quelques heures, en français.</span></div></li>
+        <li><span class="d-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 3 4 6v6c0 5 3.5 7.5 8 9 4.5-1.5 8-4 8-9V6z"/></svg></span><div><b>Sans engagement</b><span>Une estimation gratuite, vous décidez ensuite.</span></div></li>
+        <li><span class="d-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><b>Tout compris</b><span>Enlèvement, transport, dédouanement et livraison.</span></div></li>
+      </ul>
+    </div>
+
+    <form class="form-card" id="devisForm" onsubmit="return false">
+      <div class="fc-head"><span class="dot"></span><span>Devis express</span></div>
+      <h3>Dites-nous ce que vous envoyez.</h3>
+
+      <div class="field">
+        <label>Type d'envoi</label>
+        <div class="chip-row">
+          <div class="chip"><input type="radio" name="type" id="t-carton" value="Cartons" checked><label for="t-carton"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/></svg> Cartons</label></div>
+          <div class="chip"><input type="radio" name="type" id="t-barrique" value="Barrique"><label for="t-barrique"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10M7 21h10M5 7c0-2.2 14-2.2 14 0v10c0 2.2-14 2.2-14 0z"/><path d="M5 10.5h14"/></svg> Barrique</label></div>
+          <div class="chip"><input type="radio" name="type" id="t-vehicule" value="Véhicule"><label for="t-vehicule"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2v-3.34a4 4 0 0 0-1.17-2.83L18 9h-4"/><path d="M14 17V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v11h2"/><path d="M14 17H9"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg> Véhicule</label></div>
+          <div class="chip"><input type="radio" name="type" id="t-meuble" value="Meuble"><label for="t-meuble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v8M21 11v8M3 14h18M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/></svg> Meuble</label></div>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label>Destination</label>
+          <select id="f-dest">
+            <option>Bénin — Cotonou</option>
+            <option>Côte d'Ivoire — Abidjan</option>
+            <option>Cameroun — Douala / Kribi</option>
+            <option>Togo — Lomé</option>
+            <option>Sénégal — Dakar</option>
+            <option>Gabon — Libreville</option>
+            <option>Mayotte — Mamoudzou</option>
+            <option>Autre destination</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Ville de ramassage</label>
+          <input type="text" id="f-ramassage" placeholder="Ex : Bordeaux">
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label>Nom complet</label>
+          <input type="text" id="f-nom" placeholder="Votre nom">
+        </div>
+        <div class="field">
+          <label>Téléphone WhatsApp</label>
+          <input type="tel" id="f-tel" placeholder="+33 6 ..">
+        </div>
+      </div>
+
+      <button type="button" id="devisSend" class="btn btn-gold btn-lg btn-block">Recevoir mon devis</button>
+      <p class="form-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Réponse rapide, sans engagement. Vos infos restent confidentielles.</p>
+
+      <div class="form-or">ou</div>
+      <a href="https://wa.me/33615584776" target="_blank" rel="noopener" class="btn btn-wa-solid btn-block">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.52 10c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18z"/></svg>
+        Faire mon devis sur WhatsApp
+      </a>
+    </form>
+  </div>
+</section>
+
+<!-- ================= CONFIANCE ================= -->
+<section class="section cream">
+  <div class="wrap">
+    <div class="sect-head">
+      <span class="eyebrow">Ils nous ont fait confiance</span>
+      <h2>Des colis arrivés à bon port, des familles rassurées.</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="test-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg></div>
+        <p>« J'envoie des cartons à ma mère à Abidjan deux fois par an. Ils viennent tout chercher à la maison et ma famille reçoit tout sans bouger. Je ne fais plus confiance qu'à eux. »</p>
+        <div class="test-who"><span class="av">AM</span><div><b>Aïcha M.</b><span>Bordeaux → Abidjan</span></div></div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg></div>
+        <p>« Je fais venir des marchandises pour ma boutique chaque mois. Délais respectés, prix annoncé tenu, et un vrai interlocuteur qui répond sur WhatsApp. Du sérieux. »</p>
+        <div class="test-who"><span class="av">KS</span><div><b>Koffi S.</b><span>Commerçant · Lomé</span></div></div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .6-5.3 4.6 1.6 6.9L12 17.3 5.7 20.6l1.6-6.9L2 9.1l7-.6z"/></svg></div>
+        <p>« J'ai expédié ma voiture à Douala, j'étais inquiet. Tout s'est passé exactement comme prévu, avec des photos à chaque étape. Je recommande à toute la diaspora. »</p>
+        <div class="test-who"><span class="av">PE</span><div><b>Patrick E.</b><span>Bordeaux → Douala</span></div></div>
+      </div>
+    </div>
+
+    <div class="insta-head">
+      <div class="ih-l">
+        <div class="ih-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg></div>
+        <div><b>@bordoexport</b><span>Nos départs, nos colis livrés, nos coulisses</span></div>
+      </div>
+      <a href="https://instagram.com/bordoexport" target="_blank" rel="noopener" class="btn btn-ghost">Suivre sur Instagram</a>
+    </div>
+    <div class="insta-grid">
+      <image-slot id="ig-1" radius="10" src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=500&q=70&auto=format&fit=crop" placeholder="Post Instagram"></image-slot>
+      <image-slot id="ig-2" radius="10" src="https://images.unsplash.com/photo-1600518464441-9154a4dea21b?w=500&q=70&auto=format&fit=crop" placeholder="Post Instagram"></image-slot>
+      <image-slot id="ig-3" radius="10" src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=500&q=70&auto=format&fit=crop" placeholder="Post Instagram"></image-slot>
+      <image-slot id="ig-4" radius="10" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=500&q=70&auto=format&fit=crop" placeholder="Post Instagram"></image-slot>
+      <image-slot id="ig-5" radius="10" src="https://images.unsplash.com/photo-1571786256017-aee7a0c009b6?w=500&q=70&auto=format&fit=crop" placeholder="Post Instagram"></image-slot>
+      <image-slot id="ig-6" radius="10" src="https://images.unsplash.com/photo-1605281317010-fe5ffe798166?w=500&q=70&auto=format&fit=crop" placeholder="Post Instagram"></image-slot>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SUIVI ================= -->
+<section class="section suivi" id="suivi">
+  <div class="wrap suivi-in">
+    <div>
+      <span class="eyebrow">Suivi de colis</span>
+      <h2 style="margin-top:16px">Où en est mon envoi ?</h2>
+      <p>Entrez votre référence pour suivre votre colis, ou demandez le point directement à votre interlocuteur sur WhatsApp.</p>
+    </div>
+    <div>
+      <form class="suivi-form" id="suiviForm" onsubmit="return false">
+        <input type="text" id="suiviRef" placeholder="Entrez votre référence (ex : BX-2026-0481)">
+        <button type="submit" class="btn btn-gold">Suivre mon colis</button>
+      </form>
+      <a href="https://wa.me/33615584776" target="_blank" rel="noopener" class="btn btn-wa-solid" style="margin-top:12px">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.52 10c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18z"/></svg>
+        Suivre sur WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section cream">
+  <div class="wrap faq-grid">
+    <div class="faq-aside">
+      <span class="eyebrow">FAQ</span>
+      <h3 style="margin-top:16px">Une question avant d'envoyer ?</h3>
+      <p>On répond vite, en français, sans jargon. Posez votre question directement sur WhatsApp.</p>
+      <a href="https://wa.me/33615584776" target="_blank" rel="noopener" class="btn btn-wa-solid">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.52 10c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18z"/></svg>
+        Poser ma question
+      </a>
+      <a href="#devis" class="btn btn-gold">Demander un devis</a>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q">Quels sont les délais de livraison ?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-in">Comptez en général 3 à 6 semaines de porte-à-porte selon la destination et la date du prochain départ conteneur. On vous communique une fourchette précise dès votre devis, puis la date de départ réelle au moment de la réservation.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Qu'est-ce que je peux envoyer ?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-in">Cartons, barriques, meubles, électroménager, denrées non périssables, véhicules et engins. Certains produits sont réglementés selon le pays de destination — en cas de doute, demandez-nous avant de préparer votre envoi.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Comment se passe l'enlèvement à domicile ?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-in">On convient d'un créneau, on vient chercher vos colis chez vous partout en Nouvelle-Aquitaine (Bordeaux, La Rochelle, Niort et alentours). Vous pouvez aussi déposer vos colis à notre entrepôt à Bruges (33). L'emballage peut être fait par vos soins ou par nous.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Le dédouanement est-il inclus ?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-in">Oui. Nos formules porte-à-porte incluent le dédouanement à l'arrivée et la livraison jusqu'au destinataire. Vous n'avez aucune démarche douanière à gérer de votre côté.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Comment puis-je payer ?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-in">Par virement, carte ou espèces à l'enlèvement. Le montant exact est confirmé sur votre devis avant tout départ — pas de mauvaise surprise à l'arrivée.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="ft" id="contact">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <a href="#top" class="brand">
+          <img src="assets/bordoexport-logo.png" alt="Bordoexport" style="width:52px;height:52px">
+          <span><span class="brand-name">BORDO<span>EXPORT</span></span><span class="brand-sub">Wine &amp; Shipping</span></span>
+        </a>
+        <p>Fret maritime et groupage conteneur de Bordeaux vers l'Afrique de l'Ouest et centrale. Porte-à-porte, on s'occupe de tout.</p>
+        <div class="ft-social">
+          <a href="https://wa.me/33615584776" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg></a>
+          <a href="https://instagram.com/bordoexport" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h4>Naviguer</h4>
+        <a href="#services">Comment ça marche</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#calendrier">Départs</a>
+        <a href="#suivi">Suivi de colis</a>
+      </div>
+      <div class="ft-col ft-contact">
+        <h4>Contact</h4>
+        <a href="https://wa.me/33615584776" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+33 6 15 58 47 76</a>
+        <a href="mailto:contact@bordoexport.fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>contact@bordoexport.fr</a>
+        <a href="https://instagram.com/bordoexport" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor" stroke="none"/></svg>@bordoexport</a>
+        <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Entrepôt — Bruges (33520), Gironde</a>
+      </div>
+      <div class="ft-col">
+        <h4>Zones de ramassage</h4>
+        <div class="ft-zones">
+          <span>Bordeaux</span><span>Bruges</span><span>La Rochelle</span><span>Niort</span><span>Nouvelle-Aquitaine</span>
+        </div>
+        <a href="#devis" class="btn btn-gold" style="margin-top:22px">Demander un devis</a>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <span>© 2026 Bordoexport — Wine &amp; Shipping. Tous droits réservés.</span>
+      <span><a href="#">Mentions légales</a> · <a href="#">CGV</a> · <a href="#">Confidentialité</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<a href="https://wa.me/33615584776" target="_blank" rel="noopener" class="fab" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.53 0-3.03-.41-4.34-1.19l-.31-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+  <span>Écrire sur WhatsApp</span>
+</a>
+
+<script src="image-slot.js"></script>
+<script>
+// Header scroll state
+const hdr = document.getElementById('hdr');
+addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 40), {passive:true});
+
+// Mobile drawer
+const drawer = document.getElementById('drawer');
+document.getElementById('burger').addEventListener('click', () => drawer.classList.add('open'));
+document.getElementById('drawerClose').addEventListener('click', () => drawer.classList.remove('open'));
+drawer.addEventListener('click', e => { if(e.target === drawer) drawer.classList.remove('open'); });
+drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', () => drawer.classList.remove('open')));
+
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q');
+  const a = item.querySelector('.faq-a');
+  if(item.classList.contains('open')) a.style.maxHeight = a.scrollHeight + 'px';
+  q.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(o => {
+      o.classList.remove('open');
+      o.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!isOpen){ item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+  });
+});
+
+// ── Formulaires → WhatsApp ──────────────────────────────────────────────
+const WA_NUMBER = '33615584776'; // Bordoexport — +33 6 15 58 47 76
+const toWa = msg => window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+
+// Devis : pré-remplit un message structuré
+const devisSend = document.getElementById('devisSend');
+if(devisSend){
+  devisSend.addEventListener('click', () => {
+    const type = (document.querySelector('input[name="type"]:checked') || {}).value || 'Non précisé';
+    const dest = document.getElementById('f-dest').value;
+    const ramassage = document.getElementById('f-ramassage').value.trim() || 'Non précisée';
+    const nom = document.getElementById('f-nom').value.trim() || 'Non précisé';
+    const tel = document.getElementById('f-tel').value.trim() || 'Non précisé';
+    const msg =
+      "Bonjour Bordoexport, je souhaite un devis 👇\n\n" +
+      "• Type d'envoi : " + type + "\n" +
+      "• Destination : " + dest + "\n" +
+      "• Ramassage (France) : " + ramassage + "\n" +
+      "• Nom : " + nom + "\n" +
+      "• Téléphone : " + tel + "\n\n" +
+      "Merci de me confirmer le tarif.";
+    toWa(msg);
+  });
+}
+
+// Suivi : pré-remplit avec la référence
+const suiviForm = document.getElementById('suiviForm');
+if(suiviForm){
+  suiviForm.addEventListener('submit', () => {
+    const ref = document.getElementById('suiviRef').value.trim();
+    toWa(ref
+      ? "Bonjour Bordoexport, je souhaite suivre mon colis. Référence : " + ref
+      : "Bonjour Bordoexport, je souhaite suivre mon colis.");
+  });
+}
+</script>
+</body>
+</html>
